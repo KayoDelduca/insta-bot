@@ -33,6 +33,27 @@ export async function apiGet(endpoint, params = {}, base = BASE_URL) {
 }
 
 /**
+ * Faz uma chamada DELETE a API
+ */
+export async function apiDelete(endpoint, params = {}, base = BASE_URL) {
+  const url = new URL(endpoint, base);
+  for (const [key, value] of Object.entries(params)) {
+    if (value !== undefined && value !== null) {
+      url.searchParams.set(key, String(value));
+    }
+  }
+
+  const res = await fetch(url.toString(), { method: 'DELETE' });
+  const data = await res.json();
+
+  if (data.error) {
+    throw new Error(`Instagram API Error: ${data.error.message} (code ${data.error.code})`);
+  }
+
+  return data;
+}
+
+/**
  * Faz uma chamada POST a API
  */
 export async function apiPost(endpoint, body = {}, base = BASE_URL) {

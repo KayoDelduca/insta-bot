@@ -1,0 +1,65 @@
+name: Varredura de Comentarios
+
+on:
+  # 4 varreduras por dia — America/Sao_Paulo (UTC-3)
+  schedule:
+    - cron: '0 9 * * *'    # 06:00 BRT
+    - cron: '0 15 * * *'   # 12:00 BRT
+    - cron: '0 21 * * *'   # 18:00 BRT
+    - cron: '0 3 * * *'    # 00:00 BRT
+
+  # Permite rodar manualmente pela aba Actions (botao "Run workflow")
+  workflow_dispatch:
+
+# Salva o log de comentarios apagados no repo (logs/)
+permissions:
+  contents: write
+
+# Nunca roda duas varreduras ao mesmo tempo
+concurrency:
+  group: varredura
+  cancel-in-progress: false
+
+jobs:
+  varredura:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      - name: Varredura de comentarios (apaga os negativos)
+        env:
+          ACCOUNT_A_LONG_LIVED_TOKEN: ${{ secrets.ACCOUNT_A_LONG_LIVED_TOKEN }}
+          ACCOUNT_A_INSTAGRAM_USER_ID: ${{ secrets.ACCOUNT_A_INSTAGRAM_USER_ID }}
+          ACCOUNT_B_LONG_LIVED_TOKEN: ${{ secrets.ACCOUNT_B_LONG_LIVED_TOKEN }}
+          ACCOUNT_B_INSTAGRAM_USER_ID: ${{ secrets.ACCOUNT_B_INSTAGRAM_USER_ID }}
+          # Contas backup (espelho de A e B) — opcionais
+          ACCOUNT_C_LONG_LIVED_TOKEN: ${{ secrets.ACCOUNT_C_LONG_LIVED_TOKEN }}
+          ACCOUNT_C_INSTAGRAM_USER_ID: ${{ secrets.ACCOUNT_C_INSTAGRAM_USER_ID }}
+          ACCOUNT_D_LONG_LIVED_TOKEN: ${{ secrets.ACCOUNT_D_LONG_LIVED_TOKEN }}
+          ACCOUNT_D_INSTAGRAM_USER_ID: ${{ secrets.ACCOUNT_D_INSTAGRAM_USER_ID }}
+        run: node src/varredura-comentarios.js
+
+      - name: Commit do log de apagados
+        if: ${{ always() }}
+        run: |
+          if ls logs/*.jsonl >/dev/null 2>&1; then
+            git config user.name "Insta Bot"
+            git config user.email "bot@insta-bot.local"
+            git add logs/
+            git commit -m "🧹 Comentarios negativos apagados $(date -u +%Y-%m-%d\ %H:%M) UTC" || true
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push
+          else
+            echo "Nada apagado nesta varredura"
+          fi

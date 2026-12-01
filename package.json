@@ -17,7 +17,8 @@
     "sync": "node src/sync-cloudinary.js",
     "check": "node src/check-calendar.js",
     "schedule": "node src/scheduler.js",
-    "schedule:dry": "node src/dry-run.js"
+    "schedule:dry": "node src/dry-run.js",
+    "varredura": "node src/varredura-comentarios.js"
   },
   "dependencies": {
     "dotenv": "^16.4.5"
