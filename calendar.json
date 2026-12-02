@@ -1260,14 +1260,14 @@
       "type": "reel",
       "caption": "Vestido Jurema - Marinho Folhagem.\n\nLongo marinho com folhagens espalhadas em tons que brilham na luz. Estampa rica, silhueta leve — pra brilhar do dia à noite.\n\nDo PP ao GG · Pix ou até 12x no cartão · 1ª troca grátis\n\n✨ Garanta o seu em serenavestidos.com\n\n#vestidolongo #vestidofeminino #modafeminina #lookdodia #vestidoestampado #serenavestidos #vestidomarinho #vestidotropical",
       "media": "videos-serena/sv-19-jurema-musica.mp4",
-      "status": "pending",
+      "status": "failed",
       "media_url": "https://res.cloudinary.com/o110jmpz/video/upload/v1796210677/cliente-e/e-1202-jurema.mp4",
       "media_bytes": 21960906,
       "media_duration_s": 15,
       "media_size": "1080x1920",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "Credenciais da conta \"e\" nao encontradas no .env.\nEsperado: ACCOUNT_E_LONG_LIVED_TOKEN e ACCOUNT_E_INSTAGRAM_USER_ID",
-      "last_attempt_at": "2026-12-02T13:09:41.275Z"
+      "last_attempt_at": "2026-12-02T14:15:26.338Z"
     },
     {
       "id": "f-1202-europa",
@@ -1277,14 +1277,14 @@
       "type": "reel",
       "caption": "Europa.\n\nEstampa que chama atenção na medida, com caimento elegante e modelagem que valoriza o corpo. Sofisticação de dia ou de noite.\n\nDo PP ao GG · Pix ou até 12x no cartão\n\nElegância sem esforço.\n👉 Garanta o seu em almaveste.com\n\n#vestidolongo #vestidofeminino #modafeminina #lookdodia #almaveste #vestidofesta",
       "media": "videos-almaveste/av-21-vestido-europa.mp4",
-      "status": "pending",
+      "status": "failed",
       "media_url": "https://res.cloudinary.com/o110jmpz/video/upload/v1796210691/cliente-f/f-1202-europa.mp4",
       "media_bytes": 12293226,
       "media_duration_s": 15,
       "media_size": "1080x1920",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "Credenciais da conta \"f\" nao encontradas no .env.\nEsperado: ACCOUNT_F_LONG_LIVED_TOKEN e ACCOUNT_F_INSTAGRAM_USER_ID",
-      "last_attempt_at": "2026-12-02T13:09:41.276Z"
+      "last_attempt_at": "2026-12-02T14:15:26.338Z"
     },
     {
       "id": "g-1202-bianca",
@@ -1294,14 +1294,14 @@
       "type": "reel",
       "caption": "Bianca Tropical Pink.\n\nEstampa tropical em pink vibrante, com folhas e flores em tons que roubam a cena. Caimento leve e saia com movimento — o pink que vira favorito do armário.\n\nPara festas, celebrações e momentos que pedem um look especial.\n\nTamanhos do PP ao XXG · tabela de medidas no site\n\nEnvio para todo o Brasil · Pix ou cartão\n\nAlegria em tom pink.\n\n#vestidolongo #vestidomidi #modafeminina #lookdodia #vestidoestampado #casalirio #vestidorosa #vestidotropical\n\n🛍️ casaliriovestidos.com\n🔗 Site no link da bio",
       "media": "videos-casalirio/16-bianca.mp4",
-      "status": "pending",
+      "status": "failed",
       "media_url": "https://res.cloudinary.com/o110jmpz/video/upload/v1796210700/cliente-g/g-1202-bianca.mp4",
       "media_bytes": 8814253,
       "media_duration_s": 20,
       "media_size": "720x1280",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "Credenciais da conta \"g\" nao encontradas no .env.\nEsperado: ACCOUNT_G_LONG_LIVED_TOKEN e ACCOUNT_G_INSTAGRAM_USER_ID",
-      "last_attempt_at": "2026-12-02T13:09:41.276Z"
+      "last_attempt_at": "2026-12-02T14:15:26.339Z"
     },
     {
       "id": "e-1202-marajo",
