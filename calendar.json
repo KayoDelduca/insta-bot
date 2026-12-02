@@ -1366,7 +1366,10 @@
       "media_url": "https://res.cloudinary.com/o110jmpz/video/upload/v1796210778/cliente-e/e-1202-tucano.mp4",
       "media_bytes": 20550578,
       "media_duration_s": 15,
-      "media_size": "1080x1920"
+      "media_size": "1080x1920",
+      "attempts": 1,
+      "last_error": "Credenciais da conta \"e\" nao encontradas no .env.\nEsperado: ACCOUNT_E_LONG_LIVED_TOKEN e ACCOUNT_E_INSTAGRAM_USER_ID",
+      "last_attempt_at": "2026-12-02T20:30:30.252Z"
     },
     {
       "id": "f-1202-tropical",
@@ -1380,7 +1383,10 @@
       "media_url": "https://res.cloudinary.com/o110jmpz/video/upload/v1796210794/cliente-f/f-1202-tropical.mp4",
       "media_bytes": 14986616,
       "media_duration_s": 15,
-      "media_size": "1080x1920"
+      "media_size": "1080x1920",
+      "attempts": 1,
+      "last_error": "Credenciais da conta \"f\" nao encontradas no .env.\nEsperado: ACCOUNT_F_LONG_LIVED_TOKEN e ACCOUNT_F_INSTAGRAM_USER_ID",
+      "last_attempt_at": "2026-12-02T20:30:30.252Z"
     },
     {
       "id": "e-1202-coqueiro",
