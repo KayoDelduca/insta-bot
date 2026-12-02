@@ -62,6 +62,13 @@ jobs:
           ACCOUNT_C_INSTAGRAM_USER_ID: ${{ secrets.ACCOUNT_C_INSTAGRAM_USER_ID }}
           ACCOUNT_D_LONG_LIVED_TOKEN: ${{ secrets.ACCOUNT_D_LONG_LIVED_TOKEN }}
           ACCOUNT_D_INSTAGRAM_USER_ID: ${{ secrets.ACCOUNT_D_INSTAGRAM_USER_ID }}
+          # Contas E/F/G (@serena.vestidos, @almaveste.br, @casalirio.vestidos)
+          ACCOUNT_E_LONG_LIVED_TOKEN: ${{ secrets.ACCOUNT_E_LONG_LIVED_TOKEN }}
+          ACCOUNT_E_INSTAGRAM_USER_ID: ${{ secrets.ACCOUNT_E_INSTAGRAM_USER_ID }}
+          ACCOUNT_F_LONG_LIVED_TOKEN: ${{ secrets.ACCOUNT_F_LONG_LIVED_TOKEN }}
+          ACCOUNT_F_INSTAGRAM_USER_ID: ${{ secrets.ACCOUNT_F_INSTAGRAM_USER_ID }}
+          ACCOUNT_G_LONG_LIVED_TOKEN: ${{ secrets.ACCOUNT_G_LONG_LIVED_TOKEN }}
+          ACCOUNT_G_INSTAGRAM_USER_ID: ${{ secrets.ACCOUNT_G_INSTAGRAM_USER_ID }}
           CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
           CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
           CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
