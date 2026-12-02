@@ -1311,14 +1311,14 @@
       "type": "reel",
       "caption": "Vestido Marajó - Arco Multicor.\n\nLongo com estampa arco em cores vivas, do caramelo ao turquesa. Alegria em forma de vestido, pra verão inteiro.\n\nDo PP ao GG · Pix ou até 12x no cartão · 1ª troca grátis\n\n✨ Garanta o seu em serenavestidos.com\n\n#vestidolongo #vestidofeminino #modafeminina #lookdodia #vestidoestampado #serenavestidos #vestidoverao #lookdeverao",
       "media": "videos-serena/sv-20-marajo-musica.mp4",
-      "status": "pending",
+      "status": "failed",
       "media_url": "https://res.cloudinary.com/o110jmpz/video/upload/v1796210720/cliente-e/e-1202-marajo.mp4",
       "media_bytes": 20528604,
       "media_duration_s": 15,
       "media_size": "1080x1920",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "Credenciais da conta \"e\" nao encontradas no .env.\nEsperado: ACCOUNT_E_LONG_LIVED_TOKEN e ACCOUNT_E_INSTAGRAM_USER_ID",
-      "last_attempt_at": "2026-12-02T16:19:22.102Z"
+      "last_attempt_at": "2026-12-02T16:45:27.261Z"
     },
     {
       "id": "f-1202-rosa-branca",
@@ -1328,14 +1328,14 @@
       "type": "reel",
       "caption": "Rosa Branca.\n\nRosa suave que ilumina a pele, com caimento delicado e ar romântico. Perfeito pra dias que pedem leveza.\n\nDo PP ao GG · Pix ou até 12x no cartão\n\nDelicadeza que encanta.\n👉 Garanta o seu em almaveste.com\n\n#vestidolongo #vestidofeminino #modafeminina #lookdodia #vestidorosa #almaveste #vestidoverao",
       "media": "videos-almaveste/av-20-vestido-rosa-branca.mp4",
-      "status": "pending",
+      "status": "failed",
       "media_url": "https://res.cloudinary.com/o110jmpz/video/upload/v1796210734/cliente-f/f-1202-rosa-branca.mp4",
       "media_bytes": 15212781,
       "media_duration_s": 15,
       "media_size": "1080x1920",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "Credenciais da conta \"f\" nao encontradas no .env.\nEsperado: ACCOUNT_F_LONG_LIVED_TOKEN e ACCOUNT_F_INSTAGRAM_USER_ID",
-      "last_attempt_at": "2026-12-02T16:19:22.102Z"
+      "last_attempt_at": "2026-12-02T16:45:27.262Z"
     },
     {
       "id": "e-1202-paraty",
