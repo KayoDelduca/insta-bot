@@ -1362,14 +1362,14 @@
       "type": "reel",
       "caption": "Vestido Tucano - Marinho Laranja.\n\nLongo marinho com detalhes em laranja que acendem o look. Estampa marcante, silhueta fluida — presença sem esforço.\n\nDo PP ao GG · Pix ou até 12x no cartão · 1ª troca grátis\n\n✨ Garanta o seu em serenavestidos.com\n\n#vestidolongo #vestidofeminino #modafeminina #lookdodia #vestidoestampado #serenavestidos #vestidomarinho #vestidolaranja",
       "media": "videos-serena/sv-22-tucano-musica.mp4",
-      "status": "pending",
+      "status": "failed",
       "media_url": "https://res.cloudinary.com/o110jmpz/video/upload/v1796210778/cliente-e/e-1202-tucano.mp4",
       "media_bytes": 20550578,
       "media_duration_s": 15,
       "media_size": "1080x1920",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "Credenciais da conta \"e\" nao encontradas no .env.\nEsperado: ACCOUNT_E_LONG_LIVED_TOKEN e ACCOUNT_E_INSTAGRAM_USER_ID",
-      "last_attempt_at": "2026-12-02T21:45:29.300Z"
+      "last_attempt_at": "2026-12-02T23:00:33.394Z"
     },
     {
       "id": "f-1202-tropical",
@@ -1379,14 +1379,14 @@
       "type": "reel",
       "caption": "Tropical.\n\nEstampa tropical vibrante com folhas e flores, pra verão com cara de férias. Caimento leve e energia de sobra.\n\nDo PP ao GG · Pix ou até 12x no cartão\n\nVerão em forma de vestido.\n👉 Garanta o seu em almaveste.com\n\n#vestidolongo #vestidofeminino #modafeminina #lookdodia #vestidotropical #almaveste #vestidoestampado",
       "media": "videos-almaveste/av-19-vestido-tropical.mp4",
-      "status": "pending",
+      "status": "failed",
       "media_url": "https://res.cloudinary.com/o110jmpz/video/upload/v1796210794/cliente-f/f-1202-tropical.mp4",
       "media_bytes": 14986616,
       "media_duration_s": 15,
       "media_size": "1080x1920",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "Credenciais da conta \"f\" nao encontradas no .env.\nEsperado: ACCOUNT_F_LONG_LIVED_TOKEN e ACCOUNT_F_INSTAGRAM_USER_ID",
-      "last_attempt_at": "2026-12-02T21:45:29.300Z"
+      "last_attempt_at": "2026-12-02T23:00:33.394Z"
     },
     {
       "id": "e-1202-coqueiro",
