@@ -1345,14 +1345,14 @@
       "type": "reel",
       "caption": "Vestido Paraty - Creme Laranja.\n\nLongo creme com laranja marcante, estampa de verão que combina com sol e fim de tarde. Leve, colorido e fácil de amar.\n\nDo PP ao GG · Pix ou até 12x no cartão · 1ª troca grátis\n\n✨ Garanta o seu em serenavestidos.com\n\n#vestidolongo #vestidofeminino #modafeminina #lookdodia #vestidoestampado #serenavestidos #vestidolaranja #lookdeverao",
       "media": "videos-serena/sv-21-paraty-musica.mp4",
-      "status": "pending",
+      "status": "failed",
       "media_url": "https://res.cloudinary.com/o110jmpz/video/upload/v1796210757/cliente-e/e-1202-paraty.mp4",
       "media_bytes": 24579903,
       "media_duration_s": 15,
       "media_size": "1080x1920",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "Credenciais da conta \"e\" nao encontradas no .env.\nEsperado: ACCOUNT_E_LONG_LIVED_TOKEN e ACCOUNT_E_INSTAGRAM_USER_ID",
-      "last_attempt_at": "2026-12-02T18:00:37.068Z"
+      "last_attempt_at": "2026-12-02T19:15:25.534Z"
     },
     {
       "id": "e-1202-tucano",
