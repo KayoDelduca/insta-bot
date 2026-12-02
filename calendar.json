@@ -1264,7 +1264,10 @@
       "media_url": "https://res.cloudinary.com/o110jmpz/video/upload/v1796210677/cliente-e/e-1202-jurema.mp4",
       "media_bytes": 21960906,
       "media_duration_s": 15,
-      "media_size": "1080x1920"
+      "media_size": "1080x1920",
+      "attempts": 1,
+      "last_error": "Credenciais da conta \"e\" nao encontradas no .env.\nEsperado: ACCOUNT_E_LONG_LIVED_TOKEN e ACCOUNT_E_INSTAGRAM_USER_ID",
+      "last_attempt_at": "2026-12-02T13:00:32.275Z"
     },
     {
       "id": "f-1202-europa",
@@ -1278,7 +1281,10 @@
       "media_url": "https://res.cloudinary.com/o110jmpz/video/upload/v1796210691/cliente-f/f-1202-europa.mp4",
       "media_bytes": 12293226,
       "media_duration_s": 15,
-      "media_size": "1080x1920"
+      "media_size": "1080x1920",
+      "attempts": 1,
+      "last_error": "Credenciais da conta \"f\" nao encontradas no .env.\nEsperado: ACCOUNT_F_LONG_LIVED_TOKEN e ACCOUNT_F_INSTAGRAM_USER_ID",
+      "last_attempt_at": "2026-12-02T13:00:32.276Z"
     },
     {
       "id": "g-1202-bianca",
@@ -1292,7 +1298,10 @@
       "media_url": "https://res.cloudinary.com/o110jmpz/video/upload/v1796210700/cliente-g/g-1202-bianca.mp4",
       "media_bytes": 8814253,
       "media_duration_s": 20,
-      "media_size": "720x1280"
+      "media_size": "720x1280",
+      "attempts": 1,
+      "last_error": "Credenciais da conta \"g\" nao encontradas no .env.\nEsperado: ACCOUNT_G_LONG_LIVED_TOKEN e ACCOUNT_G_INSTAGRAM_USER_ID",
+      "last_attempt_at": "2026-12-02T13:00:32.276Z"
     },
     {
       "id": "e-1202-marajo",
