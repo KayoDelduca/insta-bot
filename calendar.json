@@ -1413,14 +1413,14 @@
       "type": "reel",
       "caption": "Vestido Ilhabela - Marinho Rosas.\n\nLongo marinho com rosas delicadas, romântico na medida. Da missa ao jantar, acompanha qualquer ocasião especial.\n\nDo PP ao GG · Pix ou até 12x no cartão · 1ª troca grátis\n\n✨ Garanta o seu em serenavestidos.com\n\n#vestidolongo #vestidofeminino #modafeminina #lookdodia #vestidoestampado #serenavestidos #vestidomarinho #vestidofloral",
       "media": "videos-serena/sv-06-ilhabela-falado.mp4",
-      "status": "pending",
+      "status": "failed",
       "media_url": "https://res.cloudinary.com/o110jmpz/video/upload/v1796210830/cliente-e/e-1202-ilhabela.mp4",
       "media_bytes": 16062964,
       "media_duration_s": 11,
       "media_size": "1080x1920",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "Credenciais da conta \"e\" nao encontradas no .env.\nEsperado: ACCOUNT_E_LONG_LIVED_TOKEN e ACCOUNT_E_INSTAGRAM_USER_ID",
-      "last_attempt_at": "2026-12-03T14:15:28.269Z"
+      "last_attempt_at": "2026-12-03T15:30:31.025Z"
     }
   ]
 }
