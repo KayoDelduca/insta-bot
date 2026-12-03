@@ -1401,9 +1401,9 @@
       "media_bytes": 19748331,
       "media_duration_s": 15,
       "media_size": "1080x1920",
-      "attempts": 1,
+      "attempts": 2,
       "last_error": "Credenciais da conta \"e\" nao encontradas no .env.\nEsperado: ACCOUNT_E_LONG_LIVED_TOKEN e ACCOUNT_E_INSTAGRAM_USER_ID",
-      "last_attempt_at": "2026-12-02T23:17:12.759Z"
+      "last_attempt_at": "2026-12-03T00:15:23.529Z"
     },
     {
       "id": "e-1202-ilhabela",
